@@ -1,0 +1,33 @@
+{
+  "id": "bfbackup",
+  "recipe": "bfbackup-v1",
+  "version": "1.16.1.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-bfbackup#readme",
+  "official": "https://github.com/delsol-ger/bfbackup",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "BFBackup",
+      "auth": "BFBackup contributors",
+      "descript": "Schedule incremental file backups, browse or verify the copies, and restore selected files.",
+      "important": "Open port 19540 on your trusted network. The usage guide shows how to read the generated administrator password.",
+      "release_note": "Initial TOS package for the BFBackup 1.16.1 controller."
+    },
+    "zh-cn": {
+      "name": "BFBackup",
+      "auth": "BFBackup 贡献者",
+      "descript": "计划增量文件备份，浏览和校验副本，并按需恢复文件。",
+      "important": "在可信网络通过 19540 端口访问。初始管理员密码的读取方法见使用说明。",
+      "release_note": "基于 BFBackup 1.16.1 控制端的首个 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "BFBackup",
+      "auth": "BFBackup 貢獻者",
+      "descript": "排程增量檔案備份、瀏覽和驗證副本，並按需要還原檔案。",
+      "important": "在可信網絡透過 19540 連接埠存取。初始管理員密碼的讀取方式請參閱使用說明。",
+      "release_note": "以 BFBackup 1.16.1 控制端為基礎的首個 TOS 版本。"
+    }
+  }
+}
